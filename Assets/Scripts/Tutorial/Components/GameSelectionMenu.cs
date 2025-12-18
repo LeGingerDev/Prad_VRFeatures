@@ -45,16 +45,16 @@ public class GameSelectionMenu : MonoBehaviour
         _tutorialDisplayController.Initialise(selectedGame.TutorialData);
         Close();
     }
-    public void ToggleCanvasFade(bool isFaded, bool isInstant = false)
+    public void ToggleCanvasFade(bool isVisible, bool isInstant = false)
     {
         float duration = isInstant ? 0f : 0.5f;
 
 
         //use dotween and .OnComplete handle toggling interactable
-        _fadeCanvas.DOFade(isFaded ? 1 : 0, duration).OnComplete(() =>
+        _fadeCanvas.DOFade(isVisible ? 1 : 0, duration).OnComplete(() =>
         {
-            _fadeCanvas.interactable = !isFaded;
-            _fadeCanvas.blocksRaycasts = !isFaded;
+            _fadeCanvas.interactable = isVisible;
+            _fadeCanvas.blocksRaycasts = isVisible;
         });
     }
 }

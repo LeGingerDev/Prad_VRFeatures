@@ -39,6 +39,7 @@ public class TutorialDisplayController : BaseBehaviour
         _currentTutorialData = null;
     }
 
+    [Button]
     public void Initialise(GameData tutorialData)
     {
         Open();
@@ -50,6 +51,7 @@ public class TutorialDisplayController : BaseBehaviour
         _tutorialVideoPlayer.Play();
     }
 
+    [Button]
     public void OnGameEntered()
     {
         GameModeManager.Instance.SwitchGameMode(_currentTutorialData.gameMode);
@@ -61,8 +63,8 @@ public class TutorialDisplayController : BaseBehaviour
         //use dotween and .OnComplete handle toggling interactable
         _fadeCanvas.DOFade(isVisible ? 1 : 0, duration).OnComplete(() =>
         {
-            _fadeCanvas.interactable = !isVisible;
-            _fadeCanvas.blocksRaycasts = !isVisible;
+            _fadeCanvas.interactable = isVisible;
+            _fadeCanvas.blocksRaycasts = isVisible;
         });
     }
 
