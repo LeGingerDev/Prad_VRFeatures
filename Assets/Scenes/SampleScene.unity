@@ -757,6 +757,132 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 82860283}
   m_CullTransparentMesh: 1
+--- !u!1 &97274958
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 97274959}
+  - component: {fileID: 97274963}
+  - component: {fileID: 97274962}
+  - component: {fileID: 97274961}
+  - component: {fileID: 97274960}
+  m_Layer: 5
+  m_Name: ScoreOverlay
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &97274959
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97274958}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 341011395}
+  m_Father: {fileID: 349762391}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
+--- !u!114 &97274960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97274958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2585016574255b04ca1451a754344e84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  scorePanel: {fileID: 341011394}
+  scoreText: {fileID: 197963122}
+--- !u!114 &97274961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97274958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 1015
+--- !u!114 &97274962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97274958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &97274963
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97274958}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
 --- !u!1001 &98137151
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1058,7 +1184,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -1086,7 +1212,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -1119,6 +1245,142 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 920175038460865066, guid: 774b28d82df6eea4f9faf72fc2581731, type: 3}
   m_PrefabInstance: {fileID: 6234443639884427970}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &197963120
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 197963121}
+  - component: {fileID: 197963123}
+  - component: {fileID: 197963122}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &197963121
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 197963120}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 341011395}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &197963122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 197963120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Score: 0'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &197963123
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 197963120}
+  m_CullTransparentMesh: 1
 --- !u!1 &199067502
 GameObject:
   m_ObjectHideFlags: 0
@@ -1359,7 +1621,7 @@ MonoBehaviour:
   decimation: 0.05
   smoothing: 1
   twist: 0
-  indexInSystem: 0
+  indexInSystem: 3
 --- !u!114 &206489027
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1373,172 +1635,172 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   solverIndices:
-    serializedContents: 
+    serializedContents: 8f010000900100009101000092010000930100009401000095010000960100009701000098010000990100009a0100009b0100009c0100009d0100009e0100009f010000a0010000a1010000a2010000a3010000a4010000a5010000a6010000a7010000a8010000a9010000aa010000ab010000ac010000ad010000ae010000af010000b0010000b1010000b2010000b3010000b4010000b5010000b6010000b7010000b8010000b9010000ba010000bb010000bc010000bd010000be010000bf010000c0010000c1010000c2010000c3010000c4010000c5010000c6010000c7010000c8010000c9010000ca010000cb010000cc010000cd010000ce010000cf010000d0010000d1010000d2010000d3010000d4010000d5010000d6010000d7010000d8010000d9010000da010000db010000dc010000dd010000de010000df010000e0010000e1010000e2010000e3010000e4010000e5010000e6010000e7010000e8010000e9010000ea010000eb010000ec010000ed010000ee010000ef010000f0010000f1010000f2010000f3010000f4010000f5010000f6010000f7010000f8010000f9010000fa010000fb010000fc010000fd010000fe010000ff010000000200000102000002020000030200000402000005020000060200000702000008020000090200000a0200000b0200000c0200000d0200000e0200000f02000010020000110200001202000013020000
     m_AlignBytes: 16
-  groupID: 1
+  groupID: 4
   m_CollisionMaterial: {fileID: 0}
   m_SurfaceCollisions: 1
   m_MassScale: 1
   m_SelfCollisions: 1
   restLength_: 18.704044
   elements:
-  - particle1: 0
-    particle2: 1
+  - particle1: 399
+    particle2: 400
     restLength: 0.57196474
     constraintForce: 0
     tearResistance: 1
-  - particle1: 1
-    particle2: 2
+  - particle1: 400
+    particle2: 401
     restLength: 0.5863509
     constraintForce: 0
     tearResistance: 1
-  - particle1: 2
-    particle2: 3
+  - particle1: 401
+    particle2: 402
     restLength: 0.57914764
     constraintForce: 0
     tearResistance: 1
-  - particle1: 3
-    particle2: 4
+  - particle1: 402
+    particle2: 403
     restLength: 0.5822008
     constraintForce: 0
     tearResistance: 1
-  - particle1: 4
-    particle2: 5
+  - particle1: 403
+    particle2: 404
     restLength: 0.58237845
     constraintForce: 0
     tearResistance: 1
-  - particle1: 5
-    particle2: 6
+  - particle1: 404
+    particle2: 405
     restLength: 0.5821875
     constraintForce: 0
     tearResistance: 1
-  - particle1: 6
-    particle2: 7
+  - particle1: 405
+    particle2: 406
     restLength: 0.5820968
     constraintForce: 0
     tearResistance: 1
-  - particle1: 7
-    particle2: 8
+  - particle1: 406
+    particle2: 407
     restLength: 0.582088
     constraintForce: 0
     tearResistance: 1
-  - particle1: 8
-    particle2: 9
+  - particle1: 407
+    particle2: 408
     restLength: 0.58207375
     constraintForce: 0
     tearResistance: 1
-  - particle1: 9
-    particle2: 10
+  - particle1: 408
+    particle2: 409
     restLength: 0.5819768
     constraintForce: 0
     tearResistance: 1
-  - particle1: 10
-    particle2: 11
+  - particle1: 409
+    particle2: 410
     restLength: 0.5816415
     constraintForce: 0
     tearResistance: 1
-  - particle1: 11
-    particle2: 12
+  - particle1: 410
+    particle2: 411
     restLength: 0.58053213
     constraintForce: 0
     tearResistance: 1
-  - particle1: 12
-    particle2: 13
+  - particle1: 411
+    particle2: 412
     restLength: 0.57921755
     constraintForce: 0
     tearResistance: 1
-  - particle1: 13
-    particle2: 14
+  - particle1: 412
+    particle2: 413
     restLength: 0.5846845
     constraintForce: 0
     tearResistance: 1
-  - particle1: 14
-    particle2: 15
+  - particle1: 413
+    particle2: 414
     restLength: 0.57347447
     constraintForce: 0
     tearResistance: 1
-  - particle1: 15
-    particle2: 16
+  - particle1: 414
+    particle2: 415
     restLength: 0.5706729
     constraintForce: 0
     tearResistance: 1
-  - particle1: 16
-    particle2: 17
+  - particle1: 415
+    particle2: 416
     restLength: 0.57910717
     constraintForce: 0
     tearResistance: 1
-  - particle1: 17
-    particle2: 18
+  - particle1: 416
+    particle2: 417
     restLength: 0.58254373
     constraintForce: 0
     tearResistance: 1
-  - particle1: 18
-    particle2: 19
+  - particle1: 417
+    particle2: 418
     restLength: 0.5923098
     constraintForce: 0
     tearResistance: 1
-  - particle1: 19
-    particle2: 20
+  - particle1: 418
+    particle2: 419
     restLength: 0.59030473
     constraintForce: 0
     tearResistance: 1
-  - particle1: 20
-    particle2: 21
+  - particle1: 419
+    particle2: 420
     restLength: 0.5887941
     constraintForce: 0
     tearResistance: 1
-  - particle1: 21
-    particle2: 22
+  - particle1: 420
+    particle2: 421
     restLength: 0.5900437
     constraintForce: 0
     tearResistance: 1
-  - particle1: 22
-    particle2: 23
+  - particle1: 421
+    particle2: 422
     restLength: 0.5904548
     constraintForce: 0
     tearResistance: 1
-  - particle1: 23
-    particle2: 24
+  - particle1: 422
+    particle2: 423
     restLength: 0.5905414
     constraintForce: 0
     tearResistance: 1
-  - particle1: 24
-    particle2: 25
+  - particle1: 423
+    particle2: 424
     restLength: 0.59049517
     constraintForce: 0
     tearResistance: 1
-  - particle1: 25
-    particle2: 26
+  - particle1: 424
+    particle2: 425
     restLength: 0.5904521
     constraintForce: 0
     tearResistance: 1
-  - particle1: 26
-    particle2: 27
+  - particle1: 425
+    particle2: 426
     restLength: 0.59059364
     constraintForce: 0
     tearResistance: 1
-  - particle1: 27
-    particle2: 28
+  - particle1: 426
+    particle2: 427
     restLength: 0.59107494
     constraintForce: 0
     tearResistance: 1
-  - particle1: 28
-    particle2: 29
+  - particle1: 427
+    particle2: 428
     restLength: 0.5916262
     constraintForce: 0
     tearResistance: 1
-  - particle1: 29
-    particle2: 30
+  - particle1: 428
+    particle2: 429
     restLength: 0.5898957
     constraintForce: 0
     tearResistance: 1
-  - particle1: 30
-    particle2: 31
+  - particle1: 429
+    particle2: 430
     restLength: 0.5911413
     constraintForce: 0
     tearResistance: 1
-  - particle1: 31
-    particle2: 32
+  - particle1: 430
+    particle2: 431
     restLength: 0.5819782
     constraintForce: 0
     tearResistance: 1
@@ -2049,7 +2311,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -2080,6 +2342,82 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   m_MaxRayIntersections: 0
+--- !u!1 &341011394
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 341011395}
+  - component: {fileID: 341011397}
+  - component: {fileID: 341011396}
+  m_Layer: 5
+  m_Name: Score
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &341011395
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341011394}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 197963121}
+  m_Father: {fileID: 97274959}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 40.5, y: 0}
+  m_SizeDelta: {x: 269.0157, y: 70.2848}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &341011396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341011394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: a6f826ca74df7e043867032d39a2cf37, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &341011397
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341011394}
+  m_CullTransparentMesh: 1
 --- !u!1 &349762390
 GameObject:
   m_ObjectHideFlags: 0
@@ -2111,6 +2449,7 @@ Transform:
   m_Children:
   - {fileID: 1916815498}
   - {fileID: 2095768738}
+  - {fileID: 97274959}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &359861449
@@ -5971,7 +6310,7 @@ MonoBehaviour:
   decimation: 0.05
   smoothing: 1
   twist: 0
-  indexInSystem: 1
+  indexInSystem: 0
 --- !u!114 &1360741924
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5985,172 +6324,172 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   solverIndices:
-    serializedContents: 
+    serializedContents: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d0000001e0000001f000000200000002100000022000000230000002400000025000000260000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f000000300000003100000032000000330000003400000035000000360000003700000038000000390000003a0000003b0000003c0000003d0000003e0000003f000000400000004100000042000000430000004400000045000000460000004700000048000000490000004a0000004b0000004c0000004d0000004e0000004f000000500000005100000052000000530000005400000055000000560000005700000058000000590000005a0000005b0000005c0000005d0000005e0000005f000000600000006100000062000000630000006400000065000000660000006700000068000000690000006a0000006b0000006c0000006d0000006e0000006f000000700000007100000072000000730000007400000075000000760000007700000078000000790000007a0000007b0000007c0000007d0000007e0000007f0000008000000081000000820000008300000084000000
     m_AlignBytes: 16
-  groupID: 2
+  groupID: 1
   m_CollisionMaterial: {fileID: 0}
   m_SurfaceCollisions: 1
   m_MassScale: 1
   m_SelfCollisions: 1
   restLength_: 18.704044
   elements:
-  - particle1: 133
-    particle2: 134
+  - particle1: 0
+    particle2: 1
     restLength: 0.57196474
     constraintForce: 0
     tearResistance: 1
-  - particle1: 134
-    particle2: 135
+  - particle1: 1
+    particle2: 2
     restLength: 0.5863509
     constraintForce: 0
     tearResistance: 1
-  - particle1: 135
-    particle2: 136
+  - particle1: 2
+    particle2: 3
     restLength: 0.57914764
     constraintForce: 0
     tearResistance: 1
-  - particle1: 136
-    particle2: 137
+  - particle1: 3
+    particle2: 4
     restLength: 0.5822008
     constraintForce: 0
     tearResistance: 1
-  - particle1: 137
-    particle2: 138
+  - particle1: 4
+    particle2: 5
     restLength: 0.58237845
     constraintForce: 0
     tearResistance: 1
-  - particle1: 138
-    particle2: 139
+  - particle1: 5
+    particle2: 6
     restLength: 0.5821875
     constraintForce: 0
     tearResistance: 1
-  - particle1: 139
-    particle2: 140
+  - particle1: 6
+    particle2: 7
     restLength: 0.5820968
     constraintForce: 0
     tearResistance: 1
-  - particle1: 140
-    particle2: 141
+  - particle1: 7
+    particle2: 8
     restLength: 0.582088
     constraintForce: 0
     tearResistance: 1
-  - particle1: 141
-    particle2: 142
+  - particle1: 8
+    particle2: 9
     restLength: 0.58207375
     constraintForce: 0
     tearResistance: 1
-  - particle1: 142
-    particle2: 143
+  - particle1: 9
+    particle2: 10
     restLength: 0.5819768
     constraintForce: 0
     tearResistance: 1
-  - particle1: 143
-    particle2: 144
+  - particle1: 10
+    particle2: 11
     restLength: 0.5816415
     constraintForce: 0
     tearResistance: 1
-  - particle1: 144
-    particle2: 145
+  - particle1: 11
+    particle2: 12
     restLength: 0.58053213
     constraintForce: 0
     tearResistance: 1
-  - particle1: 145
-    particle2: 146
+  - particle1: 12
+    particle2: 13
     restLength: 0.57921755
     constraintForce: 0
     tearResistance: 1
-  - particle1: 146
-    particle2: 147
+  - particle1: 13
+    particle2: 14
     restLength: 0.5846845
     constraintForce: 0
     tearResistance: 1
-  - particle1: 147
-    particle2: 148
+  - particle1: 14
+    particle2: 15
     restLength: 0.57347447
     constraintForce: 0
     tearResistance: 1
-  - particle1: 148
-    particle2: 149
+  - particle1: 15
+    particle2: 16
     restLength: 0.5706729
     constraintForce: 0
     tearResistance: 1
-  - particle1: 149
-    particle2: 150
+  - particle1: 16
+    particle2: 17
     restLength: 0.57910717
     constraintForce: 0
     tearResistance: 1
-  - particle1: 150
-    particle2: 151
+  - particle1: 17
+    particle2: 18
     restLength: 0.58254373
     constraintForce: 0
     tearResistance: 1
-  - particle1: 151
-    particle2: 152
+  - particle1: 18
+    particle2: 19
     restLength: 0.5923098
     constraintForce: 0
     tearResistance: 1
-  - particle1: 152
-    particle2: 153
+  - particle1: 19
+    particle2: 20
     restLength: 0.59030473
     constraintForce: 0
     tearResistance: 1
-  - particle1: 153
-    particle2: 154
+  - particle1: 20
+    particle2: 21
     restLength: 0.5887941
     constraintForce: 0
     tearResistance: 1
-  - particle1: 154
-    particle2: 155
+  - particle1: 21
+    particle2: 22
     restLength: 0.5900437
     constraintForce: 0
     tearResistance: 1
-  - particle1: 155
-    particle2: 156
+  - particle1: 22
+    particle2: 23
     restLength: 0.5904548
     constraintForce: 0
     tearResistance: 1
-  - particle1: 156
-    particle2: 157
+  - particle1: 23
+    particle2: 24
     restLength: 0.5905414
     constraintForce: 0
     tearResistance: 1
-  - particle1: 157
-    particle2: 158
+  - particle1: 24
+    particle2: 25
     restLength: 0.59049517
     constraintForce: 0
     tearResistance: 1
-  - particle1: 158
-    particle2: 159
+  - particle1: 25
+    particle2: 26
     restLength: 0.5904521
     constraintForce: 0
     tearResistance: 1
-  - particle1: 159
-    particle2: 160
+  - particle1: 26
+    particle2: 27
     restLength: 0.59059364
     constraintForce: 0
     tearResistance: 1
-  - particle1: 160
-    particle2: 161
+  - particle1: 27
+    particle2: 28
     restLength: 0.59107494
     constraintForce: 0
     tearResistance: 1
-  - particle1: 161
-    particle2: 162
+  - particle1: 28
+    particle2: 29
     restLength: 0.5916262
     constraintForce: 0
     tearResistance: 1
-  - particle1: 162
-    particle2: 163
+  - particle1: 29
+    particle2: 30
     restLength: 0.5898957
     constraintForce: 0
     tearResistance: 1
-  - particle1: 163
-    particle2: 164
+  - particle1: 30
+    particle2: 31
     restLength: 0.5911413
     constraintForce: 0
     tearResistance: 1
-  - particle1: 164
-    particle2: 165
+  - particle1: 31
+    particle2: 32
     restLength: 0.5819782
     constraintForce: 0
     tearResistance: 1
@@ -6346,7 +6685,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   solverIndices:
-    serializedContents: 
+    serializedContents: 0a0100000b0100000c0100000d0100000e0100000f010000100100001101000012010000130100001401000015010000160100001701000018010000190100001a0100001b0100001c0100001d0100001e0100001f010000200100002101000022010000230100002401000025010000260100002701000028010000290100002a0100002b0100002c0100002d0100002e0100002f010000300100003101000032010000330100003401000035010000360100003701000038010000390100003a0100003b0100003c0100003d0100003e0100003f010000400100004101000042010000430100004401000045010000460100004701000048010000490100004a0100004b0100004c0100004d0100004e0100004f010000500100005101000052010000530100005401000055010000560100005701000058010000590100005a0100005b0100005c0100005d0100005e0100005f010000600100006101000062010000630100006401000065010000660100006701000068010000690100006a0100006b0100006c0100006d0100006e0100006f010000700100007101000072010000730100007401000075010000760100007701000078010000790100007a0100007b0100007c0100007d0100007e0100007f010000800100008101000082010000830100008401000085010000860100008701000088010000890100008a0100008b0100008c0100008d0100008e010000
     m_AlignBytes: 16
   groupID: 3
   m_CollisionMaterial: {fileID: 0}
@@ -6804,6 +7143,52 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 763799897560185589, guid: 798157bad7358b04499c9d71cd3c0d9b, type: 3}
   m_PrefabInstance: {fileID: 1183436200}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1438000281
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1438000283}
+  - component: {fileID: 1438000282}
+  m_Layer: 0
+  m_Name: BurstCollisionWorld
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1438000282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438000281}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1a161c4294214a4fbcb7e9e94800494, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cellSpans:
+    m_AlignBytes: 16
+--- !u!4 &1438000283
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438000281}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1451546482
 GameObject:
   m_ObjectHideFlags: 0
@@ -7282,7 +7667,7 @@ MonoBehaviour:
   decimation: 0.05
   smoothing: 1
   twist: 0
-  indexInSystem: 3
+  indexInSystem: 1
 --- !u!114 &1506861361
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7296,172 +7681,172 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   solverIndices:
-    serializedContents: 
+    serializedContents: 85000000860000008700000088000000890000008a0000008b0000008c0000008d0000008e0000008f000000900000009100000092000000930000009400000095000000960000009700000098000000990000009a0000009b0000009c0000009d0000009e0000009f000000a0000000a1000000a2000000a3000000a4000000a5000000a6000000a7000000a8000000a9000000aa000000ab000000ac000000ad000000ae000000af000000b0000000b1000000b2000000b3000000b4000000b5000000b6000000b7000000b8000000b9000000ba000000bb000000bc000000bd000000be000000bf000000c0000000c1000000c2000000c3000000c4000000c5000000c6000000c7000000c8000000c9000000ca000000cb000000cc000000cd000000ce000000cf000000d0000000d1000000d2000000d3000000d4000000d5000000d6000000d7000000d8000000d9000000da000000db000000dc000000dd000000de000000df000000e0000000e1000000e2000000e3000000e4000000e5000000e6000000e7000000e8000000e9000000ea000000eb000000ec000000ed000000ee000000ef000000f0000000f1000000f2000000f3000000f4000000f5000000f6000000f7000000f8000000f9000000fa000000fb000000fc000000fd000000fe000000ff00000000010000010100000201000003010000040100000501000006010000070100000801000009010000
     m_AlignBytes: 16
-  groupID: 4
+  groupID: 2
   m_CollisionMaterial: {fileID: 0}
   m_SurfaceCollisions: 1
   m_MassScale: 1
   m_SelfCollisions: 1
   restLength_: 18.704044
   elements:
-  - particle1: 399
-    particle2: 400
+  - particle1: 133
+    particle2: 134
     restLength: 0.57196474
     constraintForce: 0
     tearResistance: 1
-  - particle1: 400
-    particle2: 401
+  - particle1: 134
+    particle2: 135
     restLength: 0.5863509
     constraintForce: 0
     tearResistance: 1
-  - particle1: 401
-    particle2: 402
+  - particle1: 135
+    particle2: 136
     restLength: 0.57914764
     constraintForce: 0
     tearResistance: 1
-  - particle1: 402
-    particle2: 403
+  - particle1: 136
+    particle2: 137
     restLength: 0.5822008
     constraintForce: 0
     tearResistance: 1
-  - particle1: 403
-    particle2: 404
+  - particle1: 137
+    particle2: 138
     restLength: 0.58237845
     constraintForce: 0
     tearResistance: 1
-  - particle1: 404
-    particle2: 405
+  - particle1: 138
+    particle2: 139
     restLength: 0.5821875
     constraintForce: 0
     tearResistance: 1
-  - particle1: 405
-    particle2: 406
+  - particle1: 139
+    particle2: 140
     restLength: 0.5820968
     constraintForce: 0
     tearResistance: 1
-  - particle1: 406
-    particle2: 407
+  - particle1: 140
+    particle2: 141
     restLength: 0.582088
     constraintForce: 0
     tearResistance: 1
-  - particle1: 407
-    particle2: 408
+  - particle1: 141
+    particle2: 142
     restLength: 0.58207375
     constraintForce: 0
     tearResistance: 1
-  - particle1: 408
-    particle2: 409
+  - particle1: 142
+    particle2: 143
     restLength: 0.5819768
     constraintForce: 0
     tearResistance: 1
-  - particle1: 409
-    particle2: 410
+  - particle1: 143
+    particle2: 144
     restLength: 0.5816415
     constraintForce: 0
     tearResistance: 1
-  - particle1: 410
-    particle2: 411
+  - particle1: 144
+    particle2: 145
     restLength: 0.58053213
     constraintForce: 0
     tearResistance: 1
-  - particle1: 411
-    particle2: 412
+  - particle1: 145
+    particle2: 146
     restLength: 0.57921755
     constraintForce: 0
     tearResistance: 1
-  - particle1: 412
-    particle2: 413
+  - particle1: 146
+    particle2: 147
     restLength: 0.5846845
     constraintForce: 0
     tearResistance: 1
-  - particle1: 413
-    particle2: 414
+  - particle1: 147
+    particle2: 148
     restLength: 0.57347447
     constraintForce: 0
     tearResistance: 1
-  - particle1: 414
-    particle2: 415
+  - particle1: 148
+    particle2: 149
     restLength: 0.5706729
     constraintForce: 0
     tearResistance: 1
-  - particle1: 415
-    particle2: 416
+  - particle1: 149
+    particle2: 150
     restLength: 0.57910717
     constraintForce: 0
     tearResistance: 1
-  - particle1: 416
-    particle2: 417
+  - particle1: 150
+    particle2: 151
     restLength: 0.58254373
     constraintForce: 0
     tearResistance: 1
-  - particle1: 417
-    particle2: 418
+  - particle1: 151
+    particle2: 152
     restLength: 0.5923098
     constraintForce: 0
     tearResistance: 1
-  - particle1: 418
-    particle2: 419
+  - particle1: 152
+    particle2: 153
     restLength: 0.59030473
     constraintForce: 0
     tearResistance: 1
-  - particle1: 419
-    particle2: 420
+  - particle1: 153
+    particle2: 154
     restLength: 0.5887941
     constraintForce: 0
     tearResistance: 1
-  - particle1: 420
-    particle2: 421
+  - particle1: 154
+    particle2: 155
     restLength: 0.5900437
     constraintForce: 0
     tearResistance: 1
-  - particle1: 421
-    particle2: 422
+  - particle1: 155
+    particle2: 156
     restLength: 0.5904548
     constraintForce: 0
     tearResistance: 1
-  - particle1: 422
-    particle2: 423
+  - particle1: 156
+    particle2: 157
     restLength: 0.5905414
     constraintForce: 0
     tearResistance: 1
-  - particle1: 423
-    particle2: 424
+  - particle1: 157
+    particle2: 158
     restLength: 0.59049517
     constraintForce: 0
     tearResistance: 1
-  - particle1: 424
-    particle2: 425
+  - particle1: 158
+    particle2: 159
     restLength: 0.5904521
     constraintForce: 0
     tearResistance: 1
-  - particle1: 425
-    particle2: 426
+  - particle1: 159
+    particle2: 160
     restLength: 0.59059364
     constraintForce: 0
     tearResistance: 1
-  - particle1: 426
-    particle2: 427
+  - particle1: 160
+    particle2: 161
     restLength: 0.59107494
     constraintForce: 0
     tearResistance: 1
-  - particle1: 427
-    particle2: 428
+  - particle1: 161
+    particle2: 162
     restLength: 0.5916262
     constraintForce: 0
     tearResistance: 1
-  - particle1: 428
-    particle2: 429
+  - particle1: 162
+    particle2: 163
     restLength: 0.5898957
     constraintForce: 0
     tearResistance: 1
-  - particle1: 429
-    particle2: 430
+  - particle1: 163
+    particle2: 164
     restLength: 0.5911413
     constraintForce: 0
     tearResistance: 1
-  - particle1: 430
-    particle2: 431
+  - particle1: 164
+    particle2: 165
     restLength: 0.5819782
     constraintForce: 0
     tearResistance: 1
@@ -7868,7 +8253,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1671750854
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7882,7 +8267,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -7923,13 +8308,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdd8c824159c9374cb5c90eb8a2bf575, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
   OnRopeCut:
     m_PersistentCalls:
       m_Calls: []
   OnAllRopesCut:
     m_PersistentCalls:
       m_Calls: []
+  OnStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
   allRopes: []
+  gameDuration: 180
+  scoreWorthPerRope: 50
+  totalRopesCut: 0
 --- !u!1 &1698406881
 GameObject:
   m_ObjectHideFlags: 0
@@ -8100,7 +8500,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -8144,13 +8544,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc81d0f2fed6d5449bbb9332ff0e37c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
   OnTargetDestroyed:
     m_PersistentCalls:
       m_Calls: []
   OnAllTargetsDestroyed:
     m_PersistentCalls:
       m_Calls: []
+  OnStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
   allTargets: []
+  gameDuration: 180
+  scoreWorthPerTarget: 50
+  numberDestroyedTargets: 0
 --- !u!4 &1771460813 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7212043021788303976, guid: 5c44b58dd8d3b3e4a866470901292c39, type: 3}
@@ -9116,7 +9531,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -9244,7 +9659,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -9429,7 +9844,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -9545,3 +9960,4 @@ SceneRoots:
   - {fileID: 349762391}
   - {fileID: 832794224}
   - {fileID: 62048857}
+  - {fileID: 1438000283}

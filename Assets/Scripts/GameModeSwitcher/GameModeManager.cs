@@ -28,6 +28,7 @@ public class GameModeManager : MonoSingleton<GameModeManager>
         if (_isTransitioning)
             return;
 
+        Publish(MinigameEventIds.ON_MINIGAME_STARTED, newMode);
         Debug.Log($"Switched game mode to: {newMode}");
         modeCover.DOFade(1, 0.5f).OnStart(() => _isTransitioning = true).OnComplete(() => SetMode(newMode));
         modeCover.DOFade(0, 0.5f).SetDelay(0.7f).OnComplete(() => _isTransitioning = false);
