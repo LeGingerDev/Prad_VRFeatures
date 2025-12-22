@@ -63,26 +63,38 @@ public class DroneCombatController : MonoBehaviour
         _rigidbody = GetComponent<Rigidbody>();
     }
 
-    private void OnEnable()
-    {
-        // Hook into movement stopped event
-        // NOTE: Replace with Topic System if preferred
-        if (_droneMovement != null)
-        {
-            // You'll need to add this subscription in the inspector or via code
-        }
-    }
-
-    public void OnMovementStopped()
-    {
-        SearchForTarget();
-    }
-
     public bool IsTargetingHandler(TargetHandler handler)
     {
         return _currentTargetHandler == handler && _isEngaged;
     }
 
+    // New method to engage a specific assigned target
+    public void EngageAssignedTarget(TargetHandler targetHandler)
+    {
+        if (targetHandler == null)
+        {
+            Debug.LogWarning("Cannot engage null target handler");
+            return;
+        }
+
+        Target target = targetHandler.GetComponent<Target>();
+
+        if (target == null)
+        {
+            Debug.LogWarning($"No Target component found on {targetHandler.gameObject.name}");
+            return;
+        }
+
+        if (target.IsDead())
+        {
+            Debug.LogWarning($"Assigned target {target.gameObject.name} is already dead");
+            return;
+        }
+
+        LockOnTarget(target);
+    }
+
+    // Keep this for manual/testing purposes
     private void SearchForTarget()
     {
         Collider[] hitColliders = Physics.OverlapSphere(transform.position, _detectionRange, _targetLayer);

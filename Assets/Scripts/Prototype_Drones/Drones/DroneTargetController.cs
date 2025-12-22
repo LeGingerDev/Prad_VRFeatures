@@ -16,6 +16,7 @@ public class DroneTargetController : BaseBehaviour
     private bool _isMoving;
     private bool _isInCombat;
     private PositionMarker _currentPositionMarker;
+    private TargetHandler _assignedTargetHandler; // Store the assigned target
 
     private void Awake()
     {
@@ -26,20 +27,24 @@ public class DroneTargetController : BaseBehaviour
             _combatController = GetComponent<DroneCombatController>();
     }
 
-
     [Topic(TargetEventIds.ON_TARGETTED)]
     public void OnTargetFocused(object sender, TargetHandler target)
     {
+        Debug.Log($"[{gameObject.name}] Received target event. Moving: {_isMoving}, Combat: {_isInCombat}");
+
         // Check if combat controller is already targeting this handler
         if (_combatController.IsTargetingHandler(target))
         {
-            Debug.Log($"Already targeting {target.gameObject.name}, ignoring duplicate target request");
+            Debug.Log($"[{gameObject.name}] Already targeting this target, ignoring");
             return;
         }
 
         // Only move if drone is idle (not moving and not in combat)
         if (!_isMoving && !_isInCombat)
         {
+            // Store the assigned target handler
+            _assignedTargetHandler = target;
+
             // Release the previous position marker if we had one
             if (_currentPositionMarker != null)
             {
@@ -51,14 +56,13 @@ public class DroneTargetController : BaseBehaviour
             _currentPositionMarker = reservedMarker;
 
             _droneMovement.RequestPath(targetPosition);
-            Debug.Log($"Drone moving to target: {target.gameObject.name}");
+            Debug.Log($"[{gameObject.name}] ✓ ASSIGNED to attack {target.gameObject.name}");
         }
         else
         {
-            Debug.Log($"Drone is busy - Moving: {_isMoving}, In Combat: {_isInCombat}");
+            Debug.Log($"[{gameObject.name}] ✗ BUSY, ignoring target");
         }
     }
-
     public void OnMovementStarted()
     {
         _isMoving = true;
@@ -67,6 +71,12 @@ public class DroneTargetController : BaseBehaviour
     public void OnMovementStopped()
     {
         _isMoving = false;
+
+        // Tell combat controller to engage the assigned target
+        if (_assignedTargetHandler != null)
+        {
+            _combatController.EngageAssignedTarget(_assignedTargetHandler);
+        }
     }
 
     public void OnCombatStarted()
@@ -77,6 +87,9 @@ public class DroneTargetController : BaseBehaviour
     public void OnCombatEnded()
     {
         _isInCombat = false;
+
+        // Clear the assigned target when combat ends
+        _assignedTargetHandler = null;
 
         // Release position marker when combat ends
         if (_currentPositionMarker != null)
@@ -90,6 +103,6 @@ public class DroneTargetController : BaseBehaviour
     [Button("Check Status")]
     private void CheckStatus()
     {
-        Debug.Log($"Is Moving: {_isMoving}, Is In Combat: {_isInCombat}");
+        Debug.Log($"Is Moving: {_isMoving}, Is In Combat: {_isInCombat}, Assigned Target: {(_assignedTargetHandler != null ? _assignedTargetHandler.gameObject.name : "None")}");
     }
 }

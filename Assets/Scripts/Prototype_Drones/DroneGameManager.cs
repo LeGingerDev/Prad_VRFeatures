@@ -1,87 +1,46 @@
-using System.Collections.Generic;
-using LGD.Core;
-using LGD.Core.Events;
 using UnityEngine;
 using UnityEngine.Events;
+using Sirenix.OdinInspector;
 
-public class DroneGameManager : BaseBehaviour
+public class DroneGameManager : BaseMinigameManager<Target>
 {
-    public UnityEvent<Target> OnTargetDestroyed;
-    public UnityEvent OnAllTargetsDestroyed;
-    public UnityEvent<GameInfoData> OnStateChanged;
-    public List<Target> allTargets = new List<Target>();
+    [FoldoutGroup("Drone Events")]
+    [SerializeField] private UnityEvent<Target> _onTargetDestroyed;
 
-    public float gameDuration = 180f;
-    public int scoreWorthPerTarget = 50;
-
-    public int numberDestroyedTargets = 0;
-
-    void Awake()
+    protected override GameModes GetGameMode()
     {
-        OnStateChanged?.Invoke(new GameInfoData
-        {
-            score = 0,
-            totalScoreAquirable = allTargets.Count * 100
-        });
+        return GameModes.Drones;
     }
 
-    public void Initialise()
+    protected override void SubscribeToObjectives()
     {
-        allTargets = new List<Target>(FindObjectsByType<Target>(FindObjectsInactive.Include, FindObjectsSortMode.None));
-        foreach (var target in allTargets)
+        foreach (Target target in _activeObjectives)
         {
             target.OnDeath += () => HandleTargetDestroyed(target);
         }
-        numberDestroyedTargets = 0;
+    }
+
+    protected override void UnsubscribeFromObjectives()
+    {
+        foreach (Target target in _activeObjectives)
+        {
+            target.OnDeath -= () => HandleTargetDestroyed(target);
+        }
     }
 
     private void HandleTargetDestroyed(Target target)
     {
-        OnTargetDestroyed?.Invoke(target);
-        allTargets.Remove(target);
-        numberDestroyedTargets++;
-        OnStateChanged?.Invoke(new GameInfoData
-        {
-            score = numberDestroyedTargets * scoreWorthPerTarget,
-            totalScoreAquirable = allTargets.Count * scoreWorthPerTarget
-        });
-        if (allTargets.Count == 0)
-        {
-            Publish(MinigameEventIds.ON_MINIGAME_ENDED, GameModes.Drones);
-            OnAllTargetsDestroyed?.Invoke();
-        }
+        HandleObjectiveCompleted(target);
     }
 
-    public GameInfoData GetCurrentGameInfo()
+    protected override void OnObjectiveCompletedSpecific(Target target)
     {
-        return new GameInfoData
-        {
-            score = numberDestroyedTargets * scoreWorthPerTarget,
-            totalScoreAquirable = allTargets.Count * scoreWorthPerTarget
-        };
-    }
-
-    [Topic(MinigameEventIds.ON_MINIGAME_STARTED)]
-    public void OnMinigameStarted(object sender, GameModes mode)
-    {
-        if (mode != GameModes.Drones)
-            return;
-
-        Initialise();
-        Publish(MinigameEventIds.ON_MINIGAME_SCORE_UPDATED, GetCurrentGameInfo());
-    }
-
-    [Topic(MinigameEventIds.ON_MINIGAME_ENDED)]
-    public void OnMinigameEnded(object sender, GameModes mode)
-    {
-        if (mode != GameModes.Drones)
-            return;
-        allTargets.Clear();
+        _onTargetDestroyed?.Invoke(target);
     }
 }
+
 public class GameInfoData
 {
-    public int score;
-    public int totalScoreAquirable;
-
+    public int completedCount;
+    public int totalCount;
 }

@@ -92,12 +92,24 @@ MonoBehaviour:
   _previewPathColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   _onMovementStarted:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343635610623985966}
+        m_TargetAssemblyTypeName: DroneTargetController, Assembly-CSharp
+        m_MethodName: OnMovementStarted
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _onMovementStopped:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8780983191991286674}
-        m_TargetAssemblyTypeName: DroneCombatController, Assembly-CSharp
+      - m_Target: {fileID: 1343635610623985966}
+        m_TargetAssemblyTypeName: DroneTargetController, Assembly-CSharp
         m_MethodName: OnMovementStopped
         m_Mode: 1
         m_Arguments:
@@ -169,10 +181,34 @@ MonoBehaviour:
         m_CallState: 2
   _onCombatStarted:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343635610623985966}
+        m_TargetAssemblyTypeName: DroneTargetController, Assembly-CSharp
+        m_MethodName: OnCombatStarted
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _onCombatEnded:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343635610623985966}
+        m_TargetAssemblyTypeName: DroneTargetController, Assembly-CSharp
+        m_MethodName: OnCombatEnded
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _drawDetectionRange: 1
   _detectionColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!114 &1343635610623985966
